@@ -112,7 +112,8 @@ document.addEventListener("DOMContentLoaded", function () {
             lengthChange: false,
             order: [[activeColIndex, "desc"]],
             columnDefs: [
-                { orderable: false, targets: [0, 4, 5] }
+                { orderable: false, targets: [0, 4, 5] },
+                { orderSequence: ["desc"], targets: [1, 2, 3] }
             ]
         });
 
