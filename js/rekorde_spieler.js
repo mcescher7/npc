@@ -22,11 +22,10 @@ document.addEventListener("DOMContentLoaded", function () {
         data.forEach(row => {
             const tr = document.createElement("tr");
             tr.innerHTML = `
-                <td>${row.year}</td>
-                <td>${row.week}</td>
-                <td>${row.manager}</td>
-                <td>${row.player}</td>
                 <td>${row.points.toFixed(2)}</td>
+                <td>${row.player}</td>
+                <td>${row.year}/${row.week}</td>
+                <td>${row.manager}</td>
             `;
             tableBody.appendChild(tr);
         });
