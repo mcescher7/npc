@@ -64,10 +64,6 @@ document.addEventListener("DOMContentLoaded", function () {
             query = query.eq("position", position);
         }
 
-        if (sortColumn === "points_per_game") {
-            query = query.gte("games", 5);
-        }
-
         const { data, error } = await query;
 
         if (error) {
