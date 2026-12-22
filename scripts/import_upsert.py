@@ -166,6 +166,7 @@ IMPORTS = {
 MATERIALIZED_VIEWS = [
     "fantasy_points_view",
     "manager_stats",
+    "player_info",
     "roster_info",
     "v_scores",
     "totw"
