@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", function () {
             tr.innerHTML = `
                 <td>${row.points.toFixed(2)}</td>
                 <td>${row.player}</td>
-                <td>${row.year}/${row.week}</td>
+                <td>${row.week}/${row.year}</td>
                 <td>${row.manager}</td>
             `;
             tableBody.appendChild(tr);
